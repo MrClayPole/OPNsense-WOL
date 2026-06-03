@@ -24,15 +24,13 @@ class WolRepository @Inject constructor() {
                 apiSecret = firewall.apiSecret,
                 allowUntrusted = firewall.allowUntrusted
             )
-            val response = api.searchWol()
+            val response = api.searchHost()
             val hosts = response.rows.map { dto ->
                 FirewallWolHost(
                     uuid = dto.uuid,
-                    device = dto.device,
                     mac = dto.mac,
                     description = dto.descr,
                     interfaceName = dto.interfaceName,
-                    enabled = dto.enabled == "1",
                     firewallId = firewall.id,
                     firewallName = firewall.name
                 )
@@ -85,7 +83,7 @@ class WolRepository @Inject constructor() {
         }
     }
 
-    suspend fun sendWol(firewall: FirewallEntity, hostUuid: String): Result<String> {
+    suspend fun wakeHost(firewall: FirewallEntity, hostUuid: String): Result<String> {
         return try {
             val api = OpnsenseClientFactory.create(
                 baseUrl = firewall.url,
@@ -93,8 +91,12 @@ class WolRepository @Inject constructor() {
                 apiSecret = firewall.apiSecret,
                 allowUntrusted = firewall.allowUntrusted
             )
-            val response = api.sendWol(hostUuid)
-            Result.success(response.result)
+            val response = api.wakeHost(hostUuid)
+            if (response.status == "error") {
+                Result.failure(Exception(response.error_msg ?: "Unknown error"))
+            } else {
+                Result.success(response.status)
+            }
         } catch (e: Exception) {
             Result.failure(e)
         }

@@ -51,7 +51,7 @@ class DashboardViewModel @Inject constructor(
                 }
 
                 _uiState.value = DashboardUiState.Success(
-                    hosts = allHosts.sortedBy { it.device },
+                    hosts = allHosts.sortedBy { it.displayName },
                     errors = errors
                 )
             } catch (e: Exception) {
@@ -62,7 +62,7 @@ class DashboardViewModel @Inject constructor(
         }
     }
 
-    fun sendWol(host: FirewallWolHost) {
+    fun wakeHost(host: FirewallWolHost) {
         viewModelScope.launch {
             val current = _uiState.value as? DashboardUiState.Success ?: return@launch
             _uiState.value = current.copy(sendingHost = host.uuid, sentHost = null, failedHost = null)
@@ -76,7 +76,7 @@ class DashboardViewModel @Inject constructor(
                 return@launch
             }
 
-            val result = wolRepository.sendWol(firewall, host.uuid)
+            val result = wolRepository.wakeHost(firewall, host.uuid)
             if (result.isSuccess) {
                 _uiState.value = current.copy(
                     sendingHost = null,

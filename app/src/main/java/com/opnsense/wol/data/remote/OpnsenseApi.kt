@@ -2,13 +2,13 @@ package com.opnsense.wol.data.remote
 
 import retrofit2.http.GET
 import retrofit2.http.POST
-import retrofit2.http.Path
+import retrofit2.http.Query
 
 interface OpnsenseApi {
 
-    @GET("api/wol/wol/searchWol")
-    suspend fun searchWol(): WolSearchResponse
+    @GET("api/wol/wol/searchHost")
+    suspend fun searchHost(): WolSearchResponse
 
-    @POST("api/wol/wol/sendWol/{uuid}")
-    suspend fun sendWol(@Path("uuid") uuid: String): WolSendResponse
+    @POST("api/wol/wol/set")
+    suspend fun wakeHost(@Query("uuid") uuid: String): WolWakeResponse
 }

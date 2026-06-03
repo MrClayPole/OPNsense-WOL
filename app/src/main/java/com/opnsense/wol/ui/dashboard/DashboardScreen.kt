@@ -175,7 +175,7 @@ fun DashboardScreen(
                                     isSending = state.sendingHost == host.uuid,
                                     showSent = state.sentHost == host.uuid,
                                     showFailed = state.failedHost == host.uuid,
-                                    onPowerOn = { viewModel.sendWol(host) }
+                                    onPowerOn = { viewModel.wakeHost(host) }
                                 )
                             }
                         }
