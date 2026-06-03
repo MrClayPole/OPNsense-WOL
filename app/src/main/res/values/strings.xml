@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPNsense WOL</string>
+    <string name="settings_title">Settings</string>
+    <string name="dashboard_title">Wake-on-LAN</string>
+    <string name="add_firewall">Add Firewall</string>
+    <string name="edit_firewall">Edit Firewall</string>
+    <string name="delete_firewall">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="firewall_name_label">Display Name</string>
+    <string name="firewall_url_label">URL</string>
+    <string name="firewall_url_hint">https://firewall.example.com</string>
+    <string name="api_key_label">API Key</string>
+    <string name="api_secret_label">API Secret</string>
+    <string name="allow_untrusted_certs">Allow untrusted certificates</string>
+    <string name="power_on">▶ Power On</string>
+    <string name="sending_wol">Sending WOL…</string>
+    <string name="wol_sent">WOL packet sent</string>
+    <string name="wol_failed">Failed to send WOL</string>
+    <string name="loading">Loading…</string>
+    <string name="no_hosts">No WOL hosts configured on this firewall</string>
+    <string name="no_firewalls">Add a firewall to get started</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_auth">Authentication failed — check API key and secret</string>
+    <string name="error_network">Cannot reach firewall — check URL</string>
+    <string name="error_plugin">WOL plugin not available on this firewall</string>
+    <string name="mac_label">MAC</string>
+    <string name="description_label">Description</string>
+    <string name="interface_label">Interface</string>
+    <string name="firewall_label">Firewall</string>
+    <string name="name_required">Name is required</string>
+    <string name="url_required">URL is required</string>
+    <string name="api_key_required">API key is required</string>
+    <string name="api_secret_required">API secret is required</string>
+    <string name="confirm_delete">Delete this firewall?</string>
+    <string name="confirm_delete_message">All hosts from this firewall will be removed from the list.</string>
+    <string name="pull_to_refresh">Pull to refresh</string>
+    <string name="retry">Retry</string>
+</resources>
