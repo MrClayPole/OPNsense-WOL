@@ -6,9 +6,9 @@ import java.util.Base64
 
 /**
  * Authenticates with OPNsense API using HTTP Basic Auth.
- * OPNsense supports both X-API-Key/X-API-Secret headers and
- * standard Basic Auth. Basic Auth is used here because some
- * reverse proxy setups (HAProxy) may strip custom headers.
+ * Only adds Content-Type: application/json for requests that
+ * have a body (POST/PUT/PATCH) — GET requests get just the
+ * Authorization header.
  */
 class AuthInterceptor(
     private val apiKey: String,
@@ -19,10 +19,15 @@ class AuthInterceptor(
         val credentials = Base64.getEncoder().encodeToString(
             "$apiKey:$apiSecret".toByteArray()
         )
-        val request = chain.request().newBuilder()
+        val builder = chain.request().newBuilder()
             .addHeader("Authorization", "Basic $credentials")
-            .addHeader("Content-Type", "application/json")
-            .build()
-        return chain.proceed(request)
+
+        // Only add Content-Type for requests with a body
+        val method = chain.request().method
+        if (method in listOf("POST", "PUT", "PATCH")) {
+            builder.addHeader("Content-Type", "application/json")
+        }
+
+        return chain.proceed(builder.build())
     }
 }
