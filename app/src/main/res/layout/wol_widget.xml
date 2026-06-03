@@ -6,24 +6,15 @@
     android:orientation="vertical"
     android:gravity="center"
     android:background="@drawable/widget_background"
-    android:padding="12dp">
+    android:padding="8dp">
 
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center"
-        android:layout_marginBottom="4dp">
-
-        <ImageView
-            android:id="@+id/widget_power_icon"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@android:drawable/ic_menu_compass"
-            android:contentDescription="Power"
-            android:layout_marginEnd="6dp" />
-
-    </LinearLayout>
+    <ImageView
+        android:id="@+id/widget_power_icon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@android:drawable/ic_menu_compass"
+        android:contentDescription="Power"
+        android:layout_marginBottom="4dp" />
 
     <TextView
         android:id="@+id/widget_host_name"
@@ -31,29 +22,8 @@
         android:layout_height="wrap_content"
         android:gravity="center"
         android:textColor="#FFFFFF"
-        android:textSize="16sp"
+        android:textSize="13sp"
         android:textStyle="bold"
-        android:ellipsize="end"
-        android:maxLines="1"
-        android:layout_marginBottom="2dp" />
-
-    <TextView
-        android:id="@+id/widget_tap_hint"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:textColor="#B0B0B0"
-        android:textSize="11sp"
-        android:text="Tap to Wake on LAN"
-        android:layout_marginBottom="2dp" />
-
-    <TextView
-        android:id="@+id/widget_interface"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:textColor="#808080"
-        android:textSize="10sp"
         android:ellipsize="end"
         android:maxLines="1" />
 

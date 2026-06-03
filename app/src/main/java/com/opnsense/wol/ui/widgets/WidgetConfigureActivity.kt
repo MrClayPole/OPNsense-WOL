@@ -249,6 +249,7 @@ private fun ConfigureScreen(
                                         firewallName = selectedFirewall?.name ?: ""
                                     )
                                     WidgetDataStore.saveConfig(context, appWidgetId, config)
+                                    HostWolWidgetProvider.updateWidget(context, appWidgetId)
                                     onConfigured()
                                 })
                             }

@@ -84,7 +84,6 @@ class WolWidgetClickActivity : ComponentActivity() {
     private fun updateWidget(context: Context, appWidgetId: Int, config: WidgetDataStore.WidgetConfig) {
         val views = RemoteViews(context.packageName, R.layout.wol_widget)
         views.setTextViewText(R.id.widget_host_name, config.hostName)
-        views.setTextViewText(R.id.widget_interface, config.hostInterface)
 
         val appWidgetManager = AppWidgetManager.getInstance(context)
         appWidgetManager?.updateAppWidget(appWidgetId, views)
