@@ -4,10 +4,37 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Background circle -->
     <path
         android:fillColor="#1A6B3C"
-        android:pathData="M0,0h108v108H0z" />
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Monitor outline -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M54,30 C40.7,30 30,40.7 30,54 C30,67.3 40.7,78 54,78 C67.3,78 78,67.3 78,54 C78,40.7 67.3,30 54,30z M58,66 L50,66 L50,58 L42,58 L42,50 L50,50 L50,42 L58,42 L58,50 L66,50 L66,58 L58,58 L58,66z" />
+        android:pathData="M36,40 L72,40 L72,58 L36,58 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Monitor screen glow -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M38.5,42.5 L69.5,42.5 L69.5,55.5 L38.5,55.5 Z" />
+    <!-- Stand -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,58 L57,58 L57,61 L51,61 Z" />
+    <!-- Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,61 L63,61 L63,63 L45,63 Z" />
+    <!-- Signal waves -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M42,52 Q46,48 50,52" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M39,49 Q46,42 53,49" />
 </vector>

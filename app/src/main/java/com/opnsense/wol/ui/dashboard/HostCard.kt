@@ -76,6 +76,15 @@ fun HostCard(
                 )
             }
 
+            // Show interface if we have one
+            if (host.interfaceName.isNotBlank()) {
+                Text(
+                    text = "Interface: ${host.interfaceName}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
             Spacer(modifier = Modifier.height(4.dp))
 
             Text(

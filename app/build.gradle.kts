@@ -45,6 +45,15 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+
+    applicationVariants.configureEach {
+        val vName = versionName
+        outputs.configureEach {
+            if (this is com.android.build.gradle.internal.api.BaseVariantOutputImpl) {
+                outputFileName = "Opnsense-WOL-v${vName}.apk"
+            }
+        }
+    }
 }
 
 dependencies {
