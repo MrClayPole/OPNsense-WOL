@@ -91,7 +91,7 @@ class WolRepository @Inject constructor() {
                 apiSecret = firewall.apiSecret,
                 allowUntrusted = firewall.allowUntrusted
             )
-            val response = api.wakeHost(hostUuid)
+            val response = api.wakeHost(mapOf("uuid" to hostUuid))
             if (response.status == "error") {
                 Result.failure(Exception(response.error_msg ?: "Unknown error"))
             } else {
