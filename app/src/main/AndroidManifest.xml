@@ -22,6 +22,37 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- WOL Widget -->
+        <receiver
+            android:name=".ui.widgets.HostWolWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/wol_widget_info" />
+        </receiver>
+
+        <!-- Widget configuration activity (launched when user places widget) -->
+        <activity
+            android:name=".ui.widgets.WidgetConfigureActivity"
+            android:exported="false"
+            android:theme="@style/Theme.OpnsenseWol">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!-- Widget tap handler (transparent, shows toast, finishes) -->
+        <activity
+            android:name=".ui.widgets.WolWidgetClickActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:excludeFromRecents="true"
+            android:taskAffinity="" />
+
     </application>
 
 </manifest>

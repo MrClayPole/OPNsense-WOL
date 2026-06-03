@@ -11,30 +11,56 @@
     <!-- Monitor outline -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M36,40 L72,40 L72,58 L36,58 Z"
+        android:pathData="M22,24 L86,24 L86,68 L22,68 Z"
         android:strokeWidth="2.5"
         android:strokeColor="#FFFFFF" />
     <!-- Monitor screen glow -->
     <path
-        android:fillColor="#4CAF50"
-        android:pathData="M38.5,42.5 L69.5,42.5 L69.5,55.5 L38.5,55.5 Z" />
+        android:fillColor="#2E7D32"
+        android:pathData="M24.5,27 L83.5,27 L83.5,65 L24.5,65 Z" />
     <!-- Stand -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M51,58 L57,58 L57,61 L51,61 Z" />
+        android:pathData="M51,68 L57,68 L57,72 L51,72 Z" />
     <!-- Base -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M45,61 L63,61 L63,63 L45,63 Z" />
-    <!-- Signal waves -->
+        android:pathData="M42,72 L66,72 L66,74 L42,74 Z" />
+
+    <!-- Signal waves (left side of screen) -->
     <path
         android:fillColor="@android:color/transparent"
-        android:strokeWidth="2"
+        android:strokeWidth="2.5"
         android:strokeColor="#FFFFFF"
-        android:pathData="M42,52 Q46,48 50,52" />
+        android:strokeLineCap="round"
+        android:pathData="M28,50 Q34,44 40,50" />
     <path
         android:fillColor="@android:color/transparent"
-        android:strokeWidth="2"
+        android:strokeWidth="2.5"
         android:strokeColor="#FFFFFF"
-        android:pathData="M39,49 Q46,42 53,49" />
+        android:strokeLineCap="round"
+        android:pathData="M26,45 Q34,34 42,45" />
+
+    <!-- Letter W -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M46,33 L48.5,58 L51,45 L53.5,58 L56,33" />
+    <!-- Letter O -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M59,54 A4.5,8 0 1,1 59,54" />
+    <!-- Letter L -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M66,33 L66,58 L75,58" />
 </vector>
