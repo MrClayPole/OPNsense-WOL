@@ -1,0 +1,37 @@
+Categories:
+  - Connectivity
+  - System
+License: MIT
+AuthorName: MrClayPole
+AuthorEmail: matclarke.clarkesnet@gmail.com
+SourceCode: https://github.com/MrClayPole/OPNsense-WOL
+IssueTracker: https://github.com/MrClayPole/OPNsense-WOL/issues
+
+AutoName: OPNsense WOL
+Summary: Wake-on-LAN for multiple OPNsense firewalls
+Description: |-
+  A native Android app for managing Wake-on-LAN hosts across one or more
+  OPNsense firewalls. Features include multi-firewall support, one-tap wake,
+  home screen widgets, Material You theming, and per-firewall untrusted
+  certificate support. No cloud services, no telemetry.
+
+  Requires Android 12+ (API 31) and the os-wol plugin on each firewall.
+
+RepoType: git
+Repo: https://github.com/MrClayPole/OPNsense-WOL
+
+Builds:
+  - versionName: 1.0.1
+    versionCode: 2
+    commit: v1.0.1
+    subdir: app
+    sudo:
+      - apt update
+      - apt install -y openjdk-21-jdk-headless
+    gradle:
+      - yes
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.1
+CurrentVersionCode: 2

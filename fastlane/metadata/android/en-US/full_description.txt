@@ -1,0 +1,19 @@
+Wake up devices on your network from anywhere with OPNsense WOL — a native Android app for managing Wake-on-LAN hosts across one or more OPNsense firewalls.
+
+Features:
+
+• Multi-firewall support — add and manage credentials for several OPNsense instances from one app
+• Host dashboard — see all WOL hosts grouped by firewall with MAC address, interface, and description
+• One-tap wake — power on any host with a single tap
+• Home screen widgets — place a 1×1 widget per host; tap to wake without opening the app
+• Material You — dynamic colours on Android 12+ with automatic dark/light theme
+• Untrusted certificate support — per-firewall toggle for self-signed or internal CA certificates
+• Secure — per-widget credential isolation; credentials never leave your device
+
+Requirements:
+
+• Android 12+ (API 31)
+• OPNsense firewall with the os-wol plugin installed
+• API key with page-wol-wol privilege
+
+This app connects directly to your OPNsense firewall's API — no cloud services, no third-party servers, no telemetry.

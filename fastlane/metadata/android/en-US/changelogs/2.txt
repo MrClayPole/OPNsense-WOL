@@ -1,0 +1,1 @@
+Initial release — manage WOL hosts across multiple OPNsense firewalls with one-tap wake, home screen widgets, and Material You theming.
